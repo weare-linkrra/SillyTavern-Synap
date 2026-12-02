@@ -1,0 +1,16 @@
+{
+    "display_name": "Synap provider",
+    "author": "Linkrra LLC",
+    "version": "1.0.0",
+    "homePage": "https://github.com/weare-linkrra/SillyTavern-Synap",
+    "js": "index.js",
+    "loading_order": 100,
+    "auto_update": false,
+    "hooks": {
+        "activate": "onActivate",
+        "enable": "onActivate",
+        "disable": "onDisable",
+        "delete": "onDisable",
+        "clean": "onDisable"
+    }
+}
